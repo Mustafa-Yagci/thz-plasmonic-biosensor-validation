@@ -1,0 +1,78 @@
+{
+  "metrics": {
+    "valid_polygons": true,
+    "num_interiors_per_arm": 3,
+    "total_holes": 6,
+    "footprint_width_um": 31.0,
+    "footprint_height_um": 35.2,
+    "nanogap_um": 0.08,
+    "top_arm_width_um": 2.2,
+    "diagonal_arm_perp_width_um": 2.2005,
+    "hole_to_hole_bridge_um": 1.8518,
+    "fill_factor_pct": 17.62,
+    "est_c_path_length_um": 33.86,
+    "rayleigh_wood_thz": 3.491,
+    "fabry_perot_echo_ps": 6.511,
+    "fabry_perot_fsr_ghz": 153.59,
+    "raster_grid": "880x880",
+    "raster_pixel_nm": 50.0,
+    "raster_gap_pixels_at_y0": 2,
+    "raster_metal_fraction_pct": 17.61
+  },
+  "gds": {
+    "gds_file": "outputs\\c_vfork_44um_polifab_3x3mm.gds",
+    "gds_size_kb": 8.32,
+    "array_grid": "68x68",
+    "total_antennas": 4624,
+    "array_size_um": 2992.0,
+    "blank_ref_center_um": [
+      5000.0,
+      0.0
+    ],
+    "layers": {
+      "1/0": "Au Antenna + Ref Frame",
+      "2/0": "EBL Alignment Marks",
+      "10/0": "Unit Cell Guide",
+      "11/0": "Blank Quartz Keepout"
+    }
+  },
+  "rcwa": {
+    "order": [
+      9,
+      9
+    ],
+    "grid": 880,
+    "freq_range_thz": [
+      0.5,
+      3.4
+    ],
+    "num_points": 39,
+    "bare_quartz_T": 0.896,
+    "f_res_air_thz": 1.12,
+    "T_min_air": 0.0976,
+    "fwhm_est_thz": 0.632,
+    "Q_rcwa_est": 1.77,
+    "f_res_analyte_145_thz": 1.1,
+    "T_min_analyte_145": 0.0962,
+    "delta_f_ghz": -20.0,
+    "sensitivity_ghz_per_riu": -44.4,
+    "convergence_at_f_res_air": {
+      "order_7": {
+        "T": 0.0962,
+        "R": 0.6047,
+        "A": 0.2991
+      },
+      "order_9": {
+        "T": 0.0976,
+        "R": 0.6092,
+        "A": 0.2933
+      },
+      "order_11": {
+        "T": 0.0995,
+        "R": 0.6393,
+        "A": 0.2612
+      }
+    },
+    "runtime_sec": 400.8
+  }
+}
