@@ -1,0 +1,118 @@
+{
+  "comparison_scope": "Head-to-head 3D FDTD (openEMS) and periodic RCWA/TEM comparison between the published SIE 2025 reference (5-finger + 3-hole V-fork on 3 um Si + 50 nm Au) and the exploratory C-Folded V-Fork (80 nm gap on Fused Quartz).",
+  "figures": [
+    "results/sie2025_vs_cfolded_broadband_comparison.png",
+    "results/biofilm_200nm_and_ebl_tolerance_comparison.png"
+  ],
+  "broadband_single_element_fdtd_df2ghz": {
+    "wood_diffraction_limit_44um_quartz_thz": 3.491,
+    "sie2025_reference": {
+      "geometry": "5 fingers + 3 holes/arm, 60 nm gap, 3 um Si + 50 nm Au reflector",
+      "fundamental_dip_thz": 1.56,
+      "s11_min_db": -19.83,
+      "re_z11_ohm_at_dip": 570.2,
+      "bw_3db_thz": 0.11,
+      "q_3db": 14.18,
+      "higher_order_s11_dips_thz": [2.67, 3.79, 4.98, 6.08],
+      "farfield_dmax_dbi": 5.94,
+      "bulk_13um_dips_thz": {"1.0": 1.56, "1.5": 1.505, "1.9": 1.455},
+      "bulk_13um_sensitivity_ghz_per_riu": 116.7
+    },
+    "cfolded_exploratory": {
+      "geometry": "C-folded 3-hole V-fork, 80 nm gap, 44 um pitch, semi-infinite Fused Quartz (eps_r=3.81)",
+      "fundamental_parallel_dip_thz": 2.464,
+      "s11_min_db": -8.34,
+      "re_z11_ohm_at_dip": 1007.2,
+      "bw_3db_thz": 0.65,
+      "q_3db": 3.79,
+      "farfield_dmax_dbi_at_2490ghz": 2.15,
+      "farfield_dmax_dbi_at_1160ghz": 1.83,
+      "bulk_13um_parallel_dips_thz": {"1.0": 2.46, "1.5": 2.21, "1.9": 2.01},
+      "bulk_13um_parallel_sensitivity_ghz_per_riu": 500.0,
+      "bulk_13um_series_im0_thz": {"1.0": 1.16, "1.5": 1.05, "1.9": 0.97},
+      "bulk_13um_series_sensitivity_ghz_per_riu": 211.1
+    }
+  },
+  "biofilm_200nm_vs_bulk_13um_fdtd_df10ghz": {
+    "cfolded_80nm_quartz": {
+      "air_thz": 2.46,
+      "biofilm_200nm_n15_thz": 2.37,
+      "bulk_13um_n15_thz": 2.21,
+      "df_200nm_ghz": -90.0,
+      "df_13um_ghz": -250.0,
+      "biofilm_capture_fraction_pct": 36.0
+    },
+    "sie2025_60nm_si_au": {
+      "air_thz": 1.56,
+      "biofilm_200nm_n15_thz": 1.53,
+      "bulk_13um_n15_thz": 1.505,
+      "df_200nm_ghz": -30.0,
+      "df_13um_ghz": -55.0,
+      "biofilm_capture_fraction_pct": 54.5
+    }
+  },
+  "ebl_30kv_tolerances_fdtd_df10ghz": {
+    "cfolded_quartz": {
+      "gap_70nm_thz": 2.45,
+      "gap_70nm_s11_db": -8.48,
+      "gap_80nm_nominal_thz": 2.46,
+      "gap_80nm_nominal_s11_db": -8.23,
+      "gap_90nm_thz": 2.47,
+      "gap_90nm_s11_db": -8.37,
+      "gap_80nm_r30nm_rounding_thz": 2.45,
+      "gap_80nm_r30nm_rounding_s11_db": -8.12
+    },
+    "sie2025_si_au": {
+      "gap_60nm_nominal_thz": 1.56,
+      "gap_60nm_nominal_s11_db": -19.83,
+      "gap_80nm_thz": 1.54,
+      "gap_80nm_s11_db": -14.0,
+      "gap_60nm_r30nm_rounding_thz": 1.53,
+      "gap_60nm_r30nm_rounding_s11_db": -12.88
+    }
+  },
+  "controlled_ablations_fdtd": {
+    "substrate_ablation_on_cfolded_80nm": {
+      "fused_quartz_semi_inf": {"n10_thz": 2.46, "n15_thz": 2.21, "sensitivity_ghz_per_riu": 500.0},
+      "silicon_semi_inf": {"n10_thz": 1.51, "n15_thz": 1.45, "sensitivity_ghz_per_riu": 120.0},
+      "si_3um_au_50nm_stack": {"n10_thz": 1.47, "n15_thz": 1.43, "sensitivity_ghz_per_riu": 80.0}
+    },
+    "gap_ablation_on_3finger_1hole_si_au": {
+      "gap_60nm_sensitivity_ghz_per_riu": 300.0,
+      "gap_80nm_sensitivity_ghz_per_riu": 100.0,
+      "gap_field_ratio_60nm_over_80nm": 1.207
+    }
+  },
+  "cross_solver_and_fabrication_checks": {
+    "volumetric_200nm_au_3d_fdtd": {
+      "cfolded_n10_thz": 2.5,
+      "cfolded_n15_thz": 2.24,
+      "cfolded_sensitivity_ghz_per_riu": 520.0,
+      "sie2025_n10_dips_thz": [1.52, 2.75, 4.22, 5.07, 5.61, 6.2, 6.81]
+    },
+    "portless_periodic_tem_openems": {
+      "cfolded_Tnorm_dip_n10_thz": 2.58,
+      "cfolded_Tnorm_dip_n15_thz": 2.28,
+      "cfolded_sensitivity_ghz_per_riu": 600.0,
+      "sie2025_Tnorm_dip_thz": 1.34,
+      "sie2025_Rabs_peak_thz": 1.28
+    },
+    "periodic_rcwa_cfolded": {
+      "f_res_air_thz": 1.12,
+      "fwhm_thz": 0.632,
+      "q_est": 1.77,
+      "f_res_1um_n145_thz": 1.1
+    },
+    "cr_5nm_adhesion_layer_rcwa": {
+      "cfolded_no_cr_thz": 1.0932,
+      "cfolded_with_5nm_cr_thz": 1.0932,
+      "sie2025_no_cr_thz": 1.7389,
+      "sie2025_with_5nm_cr_thz": 1.7381
+    },
+    "quartz_500um_fabry_perot_timegating": {
+      "echo_delay_ps": 6.511,
+      "fsr_ghz": 153.59,
+      "gated_dip_thz": 1.13
+    }
+  }
+}

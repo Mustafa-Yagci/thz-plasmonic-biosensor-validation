@@ -1,0 +1,276 @@
+{
+  "reference_sensor": "SIE 2025 Multi-Hole V-Fork (5 Fingers + 3 Holes/Arm)",
+  "substrate": "3.0 um Si (eps_r=11.9, sigma=2.5e-4 S/m) + 50 nm Au backing",
+  "geometry": {
+    "length_L_um": 65.658,
+    "width_W_um": 50.878,
+    "gap_um": 0.06,
+    "theta_deg": 105.19,
+    "holes_per_arm": 3,
+    "total_holes": 6,
+    "hole_diam_um": 2.0,
+    "pitch_Px_um": 80.66,
+    "pitch_Py_um": 65.88,
+    "fill_factor_pct": 20.05,
+    "rayleigh_wood_Si_thz": 1.077
+  },
+  "lossy_2d_sheet_fdtd": {
+    "lossy_au": true,
+    "n10_z_peaks": [
+      {
+        "freq_thz": 1.51,
+        "Re_Z11": 352.4
+      },
+      {
+        "freq_thz": 1.57,
+        "Re_Z11": 725.0
+      },
+      {
+        "freq_thz": 2.71,
+        "Re_Z11": 1940.9
+      },
+      {
+        "freq_thz": 3.79,
+        "Re_Z11": 318.9
+      },
+      {
+        "freq_thz": 3.9,
+        "Re_Z11": 2761.8
+      },
+      {
+        "freq_thz": 3.98,
+        "Re_Z11": 308.5
+      },
+      {
+        "freq_thz": 4.98,
+        "Re_Z11": 505.2
+      },
+      {
+        "freq_thz": 5.08,
+        "Re_Z11": 296.4
+      },
+      {
+        "freq_thz": 6.08,
+        "Re_Z11": 407.0
+      },
+      {
+        "freq_thz": 6.17,
+        "Re_Z11": 276.6
+      }
+    ],
+    "n10_s11_dips": [
+      {
+        "freq_thz": 1.56,
+        "S11_dB": -19.83,
+        "Re_Z11": 570.2
+      },
+      {
+        "freq_thz": 2.67,
+        "S11_dB": -9.0,
+        "Re_Z11": 547.5
+      },
+      {
+        "freq_thz": 3.79,
+        "S11_dB": -9.12,
+        "Re_Z11": 318.9
+      },
+      {
+        "freq_thz": 4.98,
+        "S11_dB": -22.43,
+        "Re_Z11": 505.2
+      },
+      {
+        "freq_thz": 6.08,
+        "S11_dB": -19.22,
+        "Re_Z11": 407.0
+      }
+    ],
+    "dmax_dbi": 5.94,
+    "n10_runtime_sec": 490.02,
+    "redshift_dips_thz": {
+      "1.0": 1.56,
+      "1.5": 1.505,
+      "1.9": 1.455
+    },
+    "redshift_ghz_per_riu": 116.7,
+    "dmax_dbi_verified": 5.94,
+    "fundamental_mode_3001pt": {
+      "f_res_thz": 1.56,
+      "s11_min_db": -19.83,
+      "fwhm_ghz": 111.44,
+      "q_factor": 14.0
+    },
+    "dft_3001pt_s11_dips": [
+      {
+        "freq_thz": 1.56,
+        "S11_dB": -19.83,
+        "Re_Z11": 570.2
+      },
+      {
+        "freq_thz": 2.67,
+        "S11_dB": -9.0,
+        "Re_Z11": 547.5
+      },
+      {
+        "freq_thz": 3.794,
+        "S11_dB": -9.39,
+        "Re_Z11": 305.9
+      },
+      {
+        "freq_thz": 4.984,
+        "S11_dB": -31.92,
+        "Re_Z11": 475.4
+      },
+      {
+        "freq_thz": 6.08,
+        "S11_dB": -19.22,
+        "Re_Z11": 407.0
+      }
+    ],
+    "dft_3001pt_z_peaks": [
+      {
+        "freq_thz": 1.512,
+        "Re_Z11": 352.5
+      },
+      {
+        "freq_thz": 1.57,
+        "Re_Z11": 725.0
+      },
+      {
+        "freq_thz": 2.708,
+        "Re_Z11": 2052.6
+      },
+      {
+        "freq_thz": 3.788,
+        "Re_Z11": 322.2
+      },
+      {
+        "freq_thz": 3.902,
+        "Re_Z11": 3031.1
+      },
+      {
+        "freq_thz": 3.98,
+        "Re_Z11": 308.5
+      },
+      {
+        "freq_thz": 4.978,
+        "Re_Z11": 507.9
+      },
+      {
+        "freq_thz": 5.078,
+        "Re_Z11": 296.8
+      },
+      {
+        "freq_thz": 6.076,
+        "Re_Z11": 423.1
+      },
+      {
+        "freq_thz": 6.174,
+        "Re_Z11": 282.2
+      }
+    ]
+  },
+  "sie2025_3d_200nm_au_fdtd": {
+    "s11_dips_n10": [
+      {
+        "freq_thz": 1.52,
+        "S11_dB": -7.94,
+        "Re_Z11": 231.5
+      },
+      {
+        "freq_thz": 2.75,
+        "S11_dB": -11.22,
+        "Re_Z11": 878.7
+      },
+      {
+        "freq_thz": 4.22,
+        "S11_dB": -13.07,
+        "Re_Z11": 338.0
+      },
+      {
+        "freq_thz": 5.07,
+        "S11_dB": -9.75,
+        "Re_Z11": 256.0
+      },
+      {
+        "freq_thz": 5.61,
+        "S11_dB": -7.7,
+        "Re_Z11": 208.2
+      },
+      {
+        "freq_thz": 6.2,
+        "S11_dB": -6.17,
+        "Re_Z11": 170.5
+      },
+      {
+        "freq_thz": 6.81,
+        "S11_dB": -6.79,
+        "Re_Z11": 186.1
+      }
+    ],
+    "dft_3001pt_s11_dips": [
+      {
+        "freq_thz": 1.516,
+        "S11_dB": -8.01,
+        "Re_Z11": 236.8
+      },
+      {
+        "freq_thz": 2.75,
+        "S11_dB": -11.22,
+        "Re_Z11": 878.7
+      },
+      {
+        "freq_thz": 4.222,
+        "S11_dB": -13.32,
+        "Re_Z11": 354.9
+      },
+      {
+        "freq_thz": 5.074,
+        "S11_dB": -9.82,
+        "Re_Z11": 256.6
+      },
+      {
+        "freq_thz": 5.614,
+        "S11_dB": -7.91,
+        "Re_Z11": 215.1
+      },
+      {
+        "freq_thz": 6.196,
+        "S11_dB": -6.39,
+        "Re_Z11": 176.9
+      },
+      {
+        "freq_thz": 6.814,
+        "S11_dB": -6.92,
+        "Re_Z11": 190.1
+      }
+    ],
+    "dft_3001pt_z_peaks": [
+      {
+        "freq_thz": 1.614,
+        "Re_Z11": 390.7
+      },
+      {
+        "freq_thz": 2.752,
+        "Re_Z11": 880.1
+      },
+      {
+        "freq_thz": 4.088,
+        "Re_Z11": 2151.2
+      },
+      {
+        "freq_thz": 4.228,
+        "Re_Z11": 390.2
+      },
+      {
+        "freq_thz": 5.074,
+        "Re_Z11": 256.6
+      }
+    ]
+  },
+  "figures": [
+    "results/sie2025_geometry_verified.png",
+    "results/sie2025_lossy_2d_vs_3d_200nm_au.png",
+    "results/sie2025_efield_and_farfield_directivity.png"
+  ]
+}

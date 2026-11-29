@@ -1,0 +1,270 @@
+{
+  "ablation_nanogap": {
+    "gap_60nm": {
+      "dips_air": [
+        {
+          "freq_thz": 1.58,
+          "S11_dB": -6.08,
+          "Re_Z11": 460.3
+        },
+        {
+          "freq_thz": 2.64,
+          "S11_dB": -6.58,
+          "Re_Z11": 235.6
+        },
+        {
+          "freq_thz": 2.96,
+          "S11_dB": -4.84,
+          "Re_Z11": 151.2
+        },
+        {
+          "freq_thz": 3.77,
+          "S11_dB": -8.43,
+          "Re_Z11": 242.5
+        },
+        {
+          "freq_thz": 4.16,
+          "S11_dB": -32.25,
+          "Re_Z11": 524.6
+        },
+        {
+          "freq_thz": 5.01,
+          "S11_dB": -15.07,
+          "Re_Z11": 669.8
+        }
+      ],
+      "fund_n10_thz": 1.58,
+      "fund_n15_thz": 1.43,
+      "sensitivity_ghz_per_riu": 300.0,
+      "fine_5ghz_grid": {
+        "fund_n10_thz": 1.58,
+        "fund_n15_thz": 1.43,
+        "sensitivity_ghz_per_riu": 300.0
+      },
+      "e_max_gap": 6.163494714606088e-11
+    },
+    "gap_80nm": {
+      "dips_air": [
+        {
+          "freq_thz": 1.6,
+          "S11_dB": -11.17,
+          "Re_Z11": 819.7
+        },
+        {
+          "freq_thz": 2.89,
+          "S11_dB": -5.77,
+          "Re_Z11": 196.1
+        },
+        {
+          "freq_thz": 3.77,
+          "S11_dB": -5.44,
+          "Re_Z11": 163.8
+        },
+        {
+          "freq_thz": 4.09,
+          "S11_dB": -35.62,
+          "Re_Z11": 494.2
+        },
+        {
+          "freq_thz": 5.21,
+          "S11_dB": -16.14,
+          "Re_Z11": 672.4
+        }
+      ],
+      "fund_n10_thz": 1.6,
+      "fund_n15_thz": 1.55,
+      "sensitivity_ghz_per_riu": 100.0,
+      "fine_5ghz_grid": {
+        "fund_n10_thz": 1.6,
+        "fund_n15_thz": 1.545,
+        "sensitivity_ghz_per_riu": 110.0
+      },
+      "e_max_gap": 5.1048797133912416e-11
+    },
+    "field_ratio_60_over_80": 1.207
+  },
+  "ablation_substrate": {
+    "S1_fused_quartz": {
+      "n10_thz": 2.46,
+      "n15_thz": 2.21,
+      "sensitivity_ghz_per_riu": 500.0,
+      "fine_5ghz_grid": {
+        "n10_thz": 2.46,
+        "n15_thz": 2.21,
+        "sensitivity_ghz_per_riu": 500.0
+      },
+      "s11_dips": [
+        {
+          "freq_thz": 2.46,
+          "S11_dB": -8.23,
+          "Re_Z11": 984.5
+        }
+      ],
+      "series_im0_thz": [
+        1.16
+      ]
+    },
+    "S2_silicon_semiinf": {
+      "n10_thz": 1.51,
+      "n15_thz": 1.45,
+      "sensitivity_ghz_per_riu": 120.0,
+      "fine_5ghz_grid": {
+        "n10_thz": 1.51,
+        "n15_thz": 1.45,
+        "sensitivity_ghz_per_riu": 120.0
+      },
+      "s11_dips": [
+        {
+          "freq_thz": 1.51,
+          "S11_dB": -17.56,
+          "Re_Z11": 651.0
+        }
+      ],
+      "series_im0_thz": [
+        0.7,
+        2.2
+      ]
+    },
+    "S3_si_3um_au_back": {
+      "n10_thz": 1.47,
+      "n15_thz": 1.43,
+      "sensitivity_ghz_per_riu": 80.0,
+      "fine_5ghz_grid": {
+        "n10_thz": 1.475,
+        "n15_thz": 1.425,
+        "sensitivity_ghz_per_riu": 100.0
+      },
+      "s11_dips": [
+        {
+          "freq_thz": 1.47,
+          "S11_dB": -9.18,
+          "Re_Z11": 1001.3
+        },
+        {
+          "freq_thz": 2.82,
+          "S11_dB": -14.94,
+          "Re_Z11": 717.9
+        },
+        {
+          "freq_thz": 3.12,
+          "S11_dB": -7.3,
+          "Re_Z11": 218.9
+        }
+      ],
+      "series_im0_thz": [
+        0.65,
+        1.8
+      ],
+      "dmax_dbi": null
+    },
+    "quartz_over_thesis_stack_ratio_10ghz": 6.25,
+    "quartz_over_thesis_stack_ratio_5ghz": 5.0
+  },
+  "adhesion_cr_quasibic_rcwa": {
+    "qbic_asymmetry": {
+      "Symmetric (1.00)": {
+        "f_air": 1.1,
+        "f_n145": 1.0,
+        "fwhm": 0.55,
+        "Q": 2.0,
+        "T_min": 0.0924,
+        "sens_ghz_per_riu": 222.2
+      },
+      "Asymmetric (0.85)": {
+        "f_air": 1.15,
+        "f_n145": 1.05,
+        "fwhm": 0.6,
+        "Q": 1.92,
+        "T_min": 0.1711,
+        "sens_ghz_per_riu": 222.2
+      },
+      "Asymmetric (0.75)": {
+        "f_air": 1.25,
+        "f_n145": 1.15,
+        "fwhm": 0.75,
+        "Q": 1.67,
+        "T_min": 0.2303,
+        "sens_ghz_per_riu": 222.2
+      }
+    },
+    "cvfork_cr_and_biofilm": {
+      "noCr_air": {
+        "f_dip": 1.0932,
+        "T_min": 0.093,
+        "A_at_dip": 0.2847
+      },
+      "with5nmCr_air": {
+        "f_dip": 1.0932,
+        "T_min": 0.093,
+        "A_at_dip": 0.2847
+      },
+      "with5nmCr_200nmBio": {
+        "f_dip": 1.0795,
+        "T_min": 0.0919,
+        "A_at_dip": 0.2899
+      },
+      "with5nmCr_13umBulk": {
+        "f_dip": 0.9685,
+        "T_min": 0.0848,
+        "A_at_dip": 0.2873
+      }
+    },
+    "sie2025_cr_and_biofilm": {
+      "noCr_air": {
+        "f_dip": 1.7389,
+        "R_min": 0.7636,
+        "A_at_dip": 0.2364
+      },
+      "with5nmCr_air": {
+        "f_dip": 1.7381,
+        "R_min": 0.7631,
+        "A_at_dip": 0.2369
+      },
+      "with5nmCr_200nmBio": {
+        "f_dip": 1.7355,
+        "R_min": 0.7624,
+        "A_at_dip": 0.2376
+      },
+      "with5nmCr_13umBulk": {
+        "f_dip": 1.7289,
+        "R_min": 0.6847,
+        "A_at_dip": 0.3153
+      }
+    },
+    "cr_shift_cvfork_ghz": 0.0,
+    "cr_shift_sie2025_ghz": -0.8,
+    "rcwa_runtime_sec": 925.0
+  },
+  "fabry_perot_time_gating": {
+    "fp_main_pulse_ps": 3.33,
+    "fp_echo_ps": 6.511,
+    "fp_first_echo_abs_ps": 9.84,
+    "fp_fsr_ghz": 153.59,
+    "time_gate_cutoff_ps": 6.8,
+    "gated_dip_thz": 1.13
+  },
+  "biofilm_and_ebl_tolerances_fdtd": {
+    "cvfork_fdtd": {
+      "air_80nm_thz": 2.46,
+      "biofilm_200nm_thz": 2.37,
+      "bulk_13um_thz": 2.21,
+      "df_200nm_ghz": -90.0,
+      "df_13um_ghz": -250.0,
+      "biofilm_capture_fraction_pct": 36.0,
+      "ebl_70nm_thz": 2.45,
+      "ebl_90nm_thz": 2.47,
+      "ebl_80nm_r30nm_thz": 2.45
+    },
+    "sie2025_fdtd": {
+      "air_60nm_thz": 1.56,
+      "biofilm_200nm_thz": 1.53,
+      "bulk_13um_thz": 1.5,
+      "df_200nm_ghz": -30.0,
+      "df_13um_ghz": -60.0,
+      "biofilm_capture_fraction_pct": 50.0,
+      "ebl_80nm_thz": 1.54,
+      "ebl_60nm_r30nm_thz": 1.53
+    }
+  },
+  "total_runtime_sec": 926.7
+}

@@ -1,0 +1,105 @@
+{
+  "design_role": "Exploratory Quartz/EBL Methodology Testbench (Not a 1.6 THz Clinical Candidate)",
+  "target_benchmark_thz": 1.6,
+  "geometry_and_substrate": {
+    "period_um": 44.0,
+    "substrate": "Fused Quartz",
+    "substrate_eps_r": 3.81,
+    "substrate_thickness_um": 500.0,
+    "au_thickness_nm": 200,
+    "gds_file": "results/cfolded_vfork_44um_polifab_3x3mm.gds",
+    "array_grid": "68x68",
+    "total_antennas": 4624,
+    "valid_polygons": true,
+    "num_interiors_per_arm": 3,
+    "total_holes": 6,
+    "footprint_width_um": 31.0,
+    "footprint_height_um": 35.2,
+    "nanogap_um": 0.08,
+    "top_arm_width_um": 2.2,
+    "diagonal_arm_perp_width_um": 2.2005,
+    "hole_to_hole_bridge_um": 1.8518,
+    "fill_factor_pct": 17.62,
+    "est_c_path_length_um": 33.86,
+    "rayleigh_wood_thz": 3.491,
+    "fabry_perot_echo_ps": 6.511,
+    "fabry_perot_fsr_ghz": 153.59
+  },
+  "fdtd_2d_vs_3d_200nm_au": {
+    "dft_points": 1501,
+    "df_ghz": 2.0,
+    "2d_conducting_sheet_n10": {
+      "s11_dip_thz_exact": 2.462,
+      "s11_dip_thz": 2.46,
+      "s11_dip_db": -8.24,
+      "re_z_peak_thz": 2.504,
+      "re_z_peak_ohm": 1166.6,
+      "fwhm_ghz": 804.0,
+      "q_factor": 3.06,
+      "series_im0_thz": [
+        1.154
+      ]
+    },
+    "3d_200nm_au_n10": {
+      "s11_dip_thz_exact": 2.498,
+      "s11_dip_thz": 2.5,
+      "s11_dip_db": -10.44,
+      "re_z_peak_thz": 2.538,
+      "re_z_peak_ohm": 956.8,
+      "fwhm_ghz": 750.0,
+      "q_factor": 3.33,
+      "series_im0_thz": [
+        1.192
+      ]
+    },
+    "3d_200nm_au_n15_13um": {
+      "s11_dip_thz_exact": 2.244,
+      "s11_dip_thz": 2.24,
+      "s11_dip_db": -10.76,
+      "re_z_peak_thz": 2.278,
+      "re_z_peak_ohm": 937.7,
+      "fwhm_ghz": 604.0,
+      "q_factor": 3.72,
+      "sensitivity_rounded_ghz_per_riu": 520.0,
+      "sensitivity_exact_ghz_per_riu": 508.0
+    }
+  },
+  "waveguide_port_tem_vs_torcwa_artifact": {
+    "method": "openEMS_WaveguidePort_TEM_PEC_PMC",
+    "n_fft": 8192,
+    "blank_quartz_T_mean": 0.9014,
+    "blank_quartz_R_mean": 0.1036,
+    "blank_quartz_T_theory": 0.896,
+    "cvfork_Tabs_dip_n10_thz": 2.58,
+    "cvfork_Tnorm_dip_n10_thz": 2.58,
+    "cvfork_Tnorm_min_n10": 0.1229,
+    "cvfork_Tnorm_dip_n15_thz": 2.28,
+    "cvfork_Tnorm_min_n15": 0.1136,
+    "cvfork_tem_sensitivity_ghz_per_riu": 600.0,
+    "torcwa_ord9_artifact_dip_thz": 1.12,
+    "torcwa_ord9_T_norm_min": 0.1089,
+    "blank_si_T_mean": 0.7078,
+    "blank_si_R_mean": 0.2997,
+    "sie2025_Tnorm_dip_thz": 1.34,
+    "sie2025_Tnorm_min": 0.1786,
+    "sie2025_Rabs_peak_thz": 1.28,
+    "sie2025_Rabs_peak": 0.707
+  },
+  "verified_limitations": {
+    "missed_1_6_thz_target": "Lower permittivity of Fused Quartz (eps_r=3.81 vs. Si eps_r=11.68) combined with a compact 33.86 um C-folded path length places the fundamental resonance at 2.46 THz (2D sheet), 2.50 THz (3D 200 nm Au), and 2.58 THz (TEM periodic), ~0.86-0.98 THz above the 1.6 THz target.",
+    "broad_q_and_low_fom": {
+      "2d_sheet_q_factor": 3.06,
+      "2d_sheet_fwhm_ghz": 804.0,
+      "3d_200nm_au_q_factor": 3.33,
+      "3d_200nm_au_fwhm_ghz": 750.0,
+      "fom_3d_per_riu": 0.693,
+      "note": "Q \u2248 3.06 (FWHM = 804 GHz) yields FoM < 0.7 RIU^-1, too broad for trace clinical sensing."
+    },
+    "torcwa_fourier_gap_bridging_artifact": "torcwa RCWA at order [9,9] over a 44 um period has ~4.9 um spatial harmonic cutoff, smearing across the 80 nm nanogap and creating an unphysical bridged-gap dip at 1.12 THz."
+  },
+  "generated_figures": [
+    "results/cfolded_vfork_unit_cell_layout.png",
+    "results/cfolded_vfork_2d_vs_3d_200nm_au.png",
+    "results/portless_tem_calibration_and_rcwa_artifact.png"
+  ]
+}

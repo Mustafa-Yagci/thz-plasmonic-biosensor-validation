@@ -1,50 +1,51 @@
-# THz Perforated C-Folded V-Fork Nanoantenna: Computational EM & GDSII Pipeline
+# Terahertz (THz) Plasmonic V-Fork Biosensors: Full-Wave Validation, Design Improvements & GDSII Layout
 
-Automated computational electromagnetics (`torcwa` RCWA + `openEMS` 3D FDTD), parametric Shapely geometry verification, and EBL GDSII mask synthesis (`gdstk`) for perforated terahertz (THz) V-fork plasmonic nanoantenna arrays developed during M.Sc. research at the University of Palermo (UniPa).
+Computational electromagnetics (`openEMS v0.37.0` 3D FDTD + `torcwa` Drude RCWA), parametric `Shapely` geometry verification, and cleanroom `30 kV` EBL GDSII synthesis (`gdstk`) for perforated terahertz (THz) plasmonic V-fork nanoantenna biosensors (University of Palermo / PoliFAB collaboration).
 
-## Highlights
+This repository is organized sequentially so a first-time reader can follow the engineering progression without confusion:
+1. **Baseline Reference Sensor (`01_reference_sie2025_sensor/`)** — Independent full-wave validation of the published SIE 2025 Multi-Hole V-Fork (`5 fingers + 3 holes/arm`, `60 nm` gap on `3 µm Si + 50 nm Au`).
+2. **Improvements Applied to the Reference Sensor (`02_reference_sensor_improvements/`)** — Controlled ablations, `5 nm Cr` adhesion-layer checks, realistic `200 nm` biofilm response, `30 kV` EBL corner-rounding tolerances, and `500 µm` Fused Quartz Fabry–Pérot `6.8 ps` time-gating.
+3. **Exploratory C-Folded Prototype (`03_exploratory_cfolded_vfork/`)** — Compact `44 × 44 µm` (`80 nm` gap) Fused Quartz antenna (`cfolded_vfork_44um_polifab_3x3mm.gds`), volumetric `200 nm Au` & portless TEM validation, diagnosis of the `torcwa` `1.12 THz` Fourier gap-bridging artifact, and transparent technical assessment of why its low quality factor (`Q ≈ 3.06`) and missed `1.6 THz` target limit clinical biomarker use.
+4. **Head-to-Head Comparison & Forward Roadmap (`04_comparative_benchmarks_and_roadmap/`)** — Direct `df = 2 GHz` broadband (`1–7 THz`), `200 nm` biofilm, and `30 kV` EBL tolerance comparisons alongside the next-generation design path.
 
-- **Parametric Geometry & Clean-Room GDSII Mask Synthesis (`scripts/c_vfork_design_and_sim.py`):**
-  - C-folded 3-hole V-fork unit cell (`P = 44.0 µm`, `g = 80 nm` nanogap, `200 nm` Drude Au on Fused Quartz `ε_r = 3.81`).
-  - Boolean-verified Shapely construction + full EBL GDSII layout (`results/c_vfork_44um_polifab_3x3mm.gds`, `68 × 68 = 4,624` antennas over `2992 µm × 2992 µm` with Vernier alignment marks and blank quartz reference keepout).
-- **Cross-Solver Computational EM Verification (`torcwa` RCWA + `openEMS` 3D FDTD):**
-  - **Periodic Array (`torcwa` `[9,9]` Fourier orders, `880 × 880` grid = `50 nm/px`):** Fundamental air transmission dip at `1.12 THz` (`Q_est ≈ 4.1`), shifting to `1.10 THz` (`Δf = -20 GHz`) under `1.0 µm` dielectric analyte (`n = 1.45`).
-  - **Isolated Single-Element 3D FDTD (`openEMS` graded mesh resolving `80 nm` / `60 nm` nanogap):** Resolves discrete gap-port `Z11` / `|S11|` and 3D farfield directivity (`Dmax = 6.02 dBi` on SIE-2025 5-finger benchmark; `f_dip = 2.47 -> 2.27 THz`, `444.4 GHz/RIU` under `5 µm` analyte `n = 1.45` on isolated C-V-fork).
-- **Published Reference Benchmarks (`scripts/scalici_hole_vfork_benchmark.py`, `scripts/sie2025_*`, `scripts/openems_sie2025_test.py`):**
-  - Reproduces periodic and single-antenna THz spectral shifts (`1–7 THz` broadband impedance `Z11`/`Z_in` and refractive-index redshift slopes) against reference UniPa hole-V-fork designs (`L = 62.86 µm` and `65.66 µm` on `3 µm Si / 50 nm Au`).
+---
 
-## Repository Structure
+## Repository Navigation (Read in Order 01 → 04)
 
-```text
-├── scripts/
-│   ├── thz_physics_tools.py               # Drude Au permittivity, Rayleigh-Wood & Fabry-Pérot helpers
-│   ├── c_vfork_design_and_sim.py          # Parametric C-V-fork geometry, GDSII export & torcwa RCWA sweep
-│   ├── openems_c_vfork_test.py            # 3D FDTD lumped-gap port validation for C-V-fork (openEMS)
-│   ├── scalici_hole_vfork_benchmark.py    # Reference hole-V-fork RCWA benchmark (n=1.0 vs n=1.5)
-│   ├── sie2025_5finger_3hole_benchmark.py # 5-finger 3-hole V-fork periodic RCWA benchmark
-│   ├── sie2025_fullband_and_efield.py     # 1-7 THz full-band diffraction, near-field |E(x,y)| & redshift
-│   ├── extract_z_s_r_params.py            # Optical S11/S21 & surface impedance Z_in extraction
-│   └── openems_sie2025_test.py            # 3D FDTD lumped-port Z11, |E|, farfield & redshift validation
-├── results/                               # Verified GDSII mask, CSV spectra, JSON summaries & PNG figures
-├── requirements.txt
-└── LICENSE
-```
+| Step | Folder | Focus & Key Verified Findings |
+| :---: | :--- | :--- |
+| **01** | [`01_reference_sie2025_sensor/`](01_reference_sie2025_sensor/README.md) | **Reference Multi-Hole V-Fork (`60 nm`, `3 µm Si + 50 nm Au`):** Independent 3D FDTD confirms sharp lock at **`1.56 THz`** (`-19.83 dB`, `FWHM = 112 GHz`, **`Q ≈ 13.93`**), directional broadside gain (`D_max = 5.94 dBi`), and `116.7 GHz/RIU` (`13 µm` bulk analyte) matching the `~1.6 THz` sialic-acid biomarker band. |
+| **02** | [`02_reference_sensor_improvements/`](02_reference_sensor_improvements/README.md) | **Reference Sensor Upgrades & Pre-Fab Characterization:** Proves substrate permittivity drives a **`6.25×` sensitivity gain** (`80 → 500 GHz/RIU` on Fused Quartz) vs. a `3.0×` penalty from `60 → 80 nm` gap relaxation; verifies negligible `5 nm Cr` loss (`-0.8 GHz`), `200 nm` biofilm capture (`54.5%`, `-30.0 GHz`), `r = 30 nm` EBL drift (`-30 GHz`), and `6.8 ps` Fabry–Pérot time-gating (`Δt = 6.511 ps`, `FSR = 153.59 GHz`). |
+| **03** | [`03_exploratory_cfolded_vfork/`](03_exploratory_cfolded_vfork/README.md) | **Exploratory C-Folded V-Fork (`80 nm`, `500 µm` Fused Quartz):** `44 × 44 µm` unit cell (`f_Wood = 3.491 THz`) and `4,624`-element GDSII testbench. Proves `torcwa` `1.12 THz` is a Fourier gap-bridging artifact; true `80 nm` resonance sits at **`2.50–2.58 THz`** with broad **`Q ≈ 3.06`** (`FWHM = 804 GHz`), explaining why it is a methodology testbench rather than the final sensor. |
+| **04** | [`04_comparative_benchmarks_and_roadmap/`](04_comparative_benchmarks_and_roadmap/README.md) | **Head-to-Head Comparison & Updates:** Side-by-side `1–7 THz` (`df = 2 GHz`) and `200 nm` biofilm / EBL tolerance comparisons, concluding with next-step recommendations: migrate the high-$Q$ SIE 2025 resonator core to low-index Quartz (`70–80 nm` re-tuned gap) and evaluate coupled dark-mode Fano/SRR high-$Q$ (`>10`) cells strictly in 3D FDTD. |
+| — | [`common/`](common/thz_physics_tools.py) | Analytical Drude Au dispersion, Rayleigh–Wood diffraction limits, Fabry–Pérot echo/FSR helpers, and THz-TDS time-gating FFT utilities. |
 
-## Quick Start
+---
 
-Verify analytical THz dispersion and geometry/GDSII generation locally (no GPU required):
+## Key Verified Numbers at a Glance
+
+| Metric | SIE 2025 Reference (`60 nm`, Si+Au) | Exploratory C-Folded (`80 nm`, Quartz) |
+| :--- | :---: | :---: |
+| **Fundamental Air Resonance & Quality Factor** | **`1.56 THz` (`Q ≈ 13.93`, `FWHM = 112 GHz`)** | `2.46–2.58 THz` (`Q ≈ 3.06`, `FWHM = 804 GHz`) |
+| **Single-Element Return Loss (`Z0 = 500 Ω`)** | **`-19.83 dB` (`1.56 THz`), `-31.92 dB` (`5.0 THz`)** | `-8.24 dB` (2D) / `-10.44 dB` (3D) |
+| **3D Far-Field Directivity (`D_max`)** | **`5.94 dBi`** (Au back mirror, reflection) | `2.15 dBi` (transparent Quartz, bidirectional) |
+| **Bulk `13 µm` Analyte Sensitivity** | `116.7 GHz/RIU` (Si-confined) | **`500.0 GHz/RIU`** (2D) / **`520.0 GHz/RIU`** (3D) |
+| **Realistic `200 nm` Biofilm Shift (`n = 1.5`)** | `-30.0 GHz` (**`54.5%`** of bulk shift) | **`-90.0 GHz`** (`36.0%` of bulk shift; `~11%` of FWHM) |
+| **`30 kV` EBL Sensitivity (`60/80 nm`, `r = 30 nm`)** | `-20 GHz` (`80 nm`), `-30 GHz` (`r = 30 nm`) | **`±10 GHz` (`±0.4%`, `2.45–2.47 THz`)** |
+
+---
+
+## Reproducing the Plots & Analytical Checks
+
+All English figures in `01`–`04` can be regenerated directly from the included scripts (`openEMS` cached runs or fresh FDTD runs) and analytical checks run standalone with Python:
 
 ```bash
 pip install -r requirements.txt
-python scripts/thz_physics_tools.py
-python scripts/c_vfork_design_and_sim.py --gds-only --out-dir results
+python common/thz_physics_tools.py --period-um 44.0 --n-sub 1.952 --thickness-um 500.0
+python 03_exploratory_cfolded_vfork/scripts/cfolded_vfork_geometry_and_gds.py --gds-only --out-dir 03_exploratory_cfolded_vfork/results
 ```
 
-For full 3D FDTD scripts (`openems_*.py`), install [openEMS](https://docs.openems.de/) (Python bindings `CSXCAD` / `openEMS`) and set `OPENEMS_DIR` if DLLs are outside `PATH`:
-
-```bash
-OPENEMS_DIR=/path/to/openEMS python scripts/openems_c_vfork_test.py --work-dir ./fdtd_runs
-```
+For full 3D FDTD runs (`openEMS v0.37.0`), install [openEMS](https://docs.openems.de/) and set `OPENEMS_DIR` if binaries reside outside `PATH`. Each folder (`01`–`04`) contains a self-contained `scripts/generate_english_figures.py` script that rebuilds its English PNGs and JSON summary.
 
 ## License
 
