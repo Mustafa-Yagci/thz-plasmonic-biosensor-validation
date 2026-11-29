@@ -95,3 +95,13 @@ Outputs are written to `results/`:
 - [results/adhesion_5nm_cr_and_quasibic_study.png](results/adhesion_5nm_cr_and_quasibic_study.png)
 - [results/fabry_perot_500um_quartz_time_gating.png](results/fabry_perot_500um_quartz_time_gating.png)
 - [results/improvements_summary.json](results/improvements_summary.json)
+
+
+---
+
+## References
+
+1. M. Scalici, *"Silicon-Integrated Sensing Devices Based on Plasmonic Nanoantennas and Two-Dimensional Field-Effect Transistors,"* Ph.D. Thesis, XXXVIII Ciclo, Università degli Studi di Palermo (2025/2026), [IRIS UniPA: 10447/720943](https://iris.unipa.it/handle/10447/720943).
+2. M. Scalici, S. Scarpulla, and P. Livreri, *"Plasmonic Nanoantennas for Cancer Detection (Paper ID: 25),"* *SIE 2025 LVI Annual Meeting*, Naples, June 23–27, 2025 (Poster).
+3. T. Liebig, *openEMS (`v0.37.0`) — Free and Open Electromagnetic Field Solver*, [https://docs.openems.de/](https://docs.openems.de/).
+4. *torcwa — PyTorch Rigorous Coupled-Wave Analysis (RCWA) Electromagnetic Solver* (Drude-metal periodic dispersion modeling).

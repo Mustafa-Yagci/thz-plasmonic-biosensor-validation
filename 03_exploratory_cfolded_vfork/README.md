@@ -70,3 +70,12 @@ To regenerate all three figures and the summary JSON from cached `E:\openEMS` da
 ```bash
 python scripts/generate_english_figures.py
 ```
+
+
+---
+
+## References
+
+1. M. Scalici, *"Silicon-Integrated Sensing Devices Based on Plasmonic Nanoantennas and Two-Dimensional Field-Effect Transistors,"* Ph.D. Thesis, XXXVIII Ciclo, Università degli Studi di Palermo (2025/2026), [IRIS UniPA: 10447/720943](https://iris.unipa.it/handle/10447/720943).
+2. T. Liebig, *openEMS (`v0.37.0`) — Free and Open Electromagnetic Field Solver*, [https://docs.openems.de/](https://docs.openems.de/).
+3. *torcwa — PyTorch Rigorous Coupled-Wave Analysis (RCWA) Electromagnetic Solver* (periodic Drude-gold Fourier truncation diagnostics).
