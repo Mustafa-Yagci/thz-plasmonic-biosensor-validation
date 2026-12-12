@@ -12,16 +12,15 @@ This repository is organized sequentially so a first-time reader can follow the 
 
 ## Repository Navigation (Read in Order 01 → 04)
 
-| Step | Folder | Focus & Key Verified Findings |
+| Step | Resource | Key Focus & Verified Findings |
 | :---: | :--- | :--- |
-| **01** | [`01_reference_sie2025_sensor/`](01_reference_sie2025_sensor/README.md) | **Reference Multi-Hole V-Fork (`60 nm`, `3 µm Si + 50 nm Au`):** Independent 3D FDTD confirms sharp lock at **`1.56 THz`** (`-19.83 dB`, `FWHM = 112 GHz`, **`Q ≈ 13.93`**), directional broadside gain (`D_max = 5.94 dBi`), and `116.7 GHz/RIU` (`13 µm` bulk analyte) matching the `~1.6 THz` sialic-acid biomarker band. |
-| **02** | [`02_reference_sensor_improvements/`](02_reference_sensor_improvements/README.md) | **Reference Sensor Upgrades & Pre-Fab Characterization:** Proves substrate permittivity drives a **`6.25×` sensitivity gain** (`80 → 500 GHz/RIU` on Fused Quartz) vs. a `3.0×` penalty from `60 → 80 nm` gap relaxation; verifies negligible `5 nm Cr` loss (`-0.8 GHz`), `200 nm` biofilm capture (`54.5%`, `-30.0 GHz`), `r = 30 nm` EBL drift (`-30 GHz`), and `6.8 ps` Fabry–Pérot time-gating (`Δt = 6.511 ps`, `FSR = 153.59 GHz`). |
-| **03** | [`03_exploratory_cfolded_vfork/`](03_exploratory_cfolded_vfork/README.md) | **Exploratory C-Folded V-Fork (`80 nm`, `500 µm` Fused Quartz):** `44 × 44 µm` unit cell (`f_Wood = 3.491 THz`) and `4,624`-element GDSII testbench. Proves `torcwa` `1.12 THz` is a Fourier gap-bridging artifact; true `80 nm` resonance sits at **`2.50–2.58 THz`** with broad **`Q ≈ 3.06`** (`FWHM = 804 GHz`), explaining why it is a methodology testbench rather than the final sensor. |
-| **04** | [`04_comparative_benchmarks_and_roadmap/`](04_comparative_benchmarks_and_roadmap/README.md) | **Head-to-Head Comparison & Updates:** Side-by-side `1–7 THz` (`df = 2 GHz`) and `200 nm` biofilm / EBL tolerance comparisons, concluding with next-step recommendations: migrate the high-$Q$ SIE 2025 resonator core to low-index Quartz (`70–80 nm` re-tuned gap) and evaluate coupled dark-mode Fano/SRR high-$Q$ (`>10`) cells strictly in 3D FDTD. |
-| **Report** | [`docs/THz_VFork_Technical_Report_EN.pdf`](docs/THz_VFork_Technical_Report_EN.pdf) | **Complete 11-Page English Technical Report (PDF):** Consolidates sections `01`–`04` with all `12` verified English plots, quantitative tables, fabrication guardrails, and references for offline reading. |
-| **Overview PDF** | [`docs/Full_Wave_Validation__Substrate_Optimization__and_Fabrication_Assessment_of_THz_Plasmonic_V_Fork_Biosensors.pdf`](docs/Full_Wave_Validation__Substrate_Optimization__and_Fabrication_Assessment_of_THz_Plasmonic_V_Fork_Biosensors.pdf) | **Visual Summary & Presentation Deck (PDF):** Concise visual synthesis covering full-wave validation, substrate optimization (`Si` vs. `Fused Quartz`), and `30 kV` EBL fabrication assessment. |
-| — | [`common/`](common/thz_physics_tools.py) | Analytical Drude Au dispersion, Rayleigh–Wood diffraction limits, Fabry–Pérot echo/FSR helpers, and THz-TDS time-gating FFT utilities. |
-
+| **01** | [Reference V-Fork](01_reference_sie2025_sensor/README.md) | **SIE 2025 Baseline (`60 nm`, Si+Au):** `1.56 THz` (`Q ≈ 13.93`, `D_max = 5.94 dBi`), `116.7 GHz/RIU` bulk sensitivity. |
+| **02** | [Sensor Improvements](02_reference_sensor_improvements/README.md) | **Upgrades & Pre-Fab:** `6.25×` Quartz sensitivity gain (`500 GHz/RIU`), `5 nm Cr` check, `200 nm` biofilm, `6.8 ps` time-gating. |
+| **03** | [Exploratory C-Folded](03_exploratory_cfolded_vfork/README.md) | **C-Folded (`80 nm`, Quartz):** `44 × 44 µm` GDSII testbench; `2.50–2.58 THz` (`Q ≈ 3.06`), `torcwa` artifact diagnosis. |
+| **04** | [Benchmarks & Roadmap](04_comparative_benchmarks_and_roadmap/README.md) | **Comparison & Next Steps:** `1–7 THz` head-to-head benchmarks and Quartz / dark-mode Fano (`Q > 10`) roadmap. |
+| **Report** | [Technical Report (PDF)](docs/THz_VFork_Technical_Report_EN.pdf) | **11-Page English Report:** Full `01`–`04` synthesis, `12` plots, quantitative tables, and fabrication guardrails. |
+| **Overview** | [Overview Deck (PDF)](docs/Full_Wave_Validation__Substrate_Optimization__and_Fabrication_Assessment_of_THz_Plasmonic_V_Fork_Biosensors.pdf) | **Visual Summary:** Full-wave validation, substrate optimization (`Si` vs. Quartz), and `30 kV` EBL assessment. |
+| **Tools** | [Physics Utilities](common/thz_physics_tools.py) | Drude Au dispersion, Rayleigh–Wood limits, Fabry–Pérot echo/FSR, and THz-TDS time-gating helpers. |
 ---
 
 ## Key Verified Numbers at a Glance
