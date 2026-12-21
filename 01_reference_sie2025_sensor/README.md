@@ -72,7 +72,7 @@ Loading the sensor with a `13 µm` dielectric analyte slab (`n = 1.0, 1.5, 1.9`)
 - [`results/sie2025_summary.json`](results/sie2025_summary.json) — Machine-readable geometry, impedance, `Q`/`FWHM`, directivity, and redshift metrics
 
 ### Scripts
-- [`scripts/generate_english_figures.py`](scripts/generate_english_figures.py) — Fast post-processor that loads cached `E:\openEMS` FDTD runs (`run_sie2025_lossy_n10` and `run_s1_sie3d_n10`) and generates all 3 English figures plus `results/sie2025_summary.json`
+- [`scripts/generate_english_figures.py`](scripts/generate_english_figures.py) — Fast post-processor that loads cached local `openEMS` FDTD runs (`run_sie2025_lossy_n10` and `run_s1_sie3d_n10`) and generates all 3 English figures plus `results/sie2025_summary.json`
 - [`scripts/sie2025_geometry_and_rcwa.py`](scripts/sie2025_geometry_and_rcwa.py) — Exact Shapely polygon builder (`build_sie2025_unit_cell`) and periodic `torcwa` RCWA benchmark
 - [`scripts/sie2025_fullband_and_efield.py`](scripts/sie2025_fullband_and_efield.py) — `1–7 THz` periodic RCWA diffraction, near-field `|E(x,y)|`, and analyte sweep
 - [`scripts/sie2025_3d_fdtd.py`](scripts/sie2025_3d_fdtd.py) — `openEMS` 3D FDTD full-wave simulation setup (single-element lumped port + `nf2ff`)
